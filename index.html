@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Виртуальная открытка ко Дню святого Валентина</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="background"></div>
+    <div class="heart-fall"></div>
+    <main class="card-shell">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <h1>С Днем святого Валентина</h1>
+          <p>Откройте конверт, добавьте ваше послание и украсьте воспоминания романтической галереей.</p>
+          <div class="hero-actions">
+            <button id="open-envelope">Открыть конверт</button>
+            <button id="play-music">Включить фортепиано</button>
+          </div>
+          <div class="countdown-box">
+            <span>До следующего особенного дня осталось:</span>
+            <div id="countdown">00д 00ч 00м 00с</div>
+          </div>
+        </div>
+        <div class="envelope-panel">
+          <div class="envelope" id="envelope">
+            <div class="seal" id="wax-seal">💞</div>
+            <div class="flap"></div>
+            <div class="letter" id="letter">
+              <div class="letter-text" id="letter-text">Ваше послание появится здесь...</div>
+            </div>
+          </div>
+          <div class="message-input">
+            <label>Персональное сообщение</label>
+            <textarea id="message" placeholder="Напишите слова любви..."></textarea>
+            <button id="update-message">Обновить конверт</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-grid">
+        <article class="feature card">
+          <h2>Романтическая галерея</h2>
+          <p>Загрузите любимые фотографии, чтобы оформить их в цветочную рамку.</p>
+          <input id="photo-upload" type="file" accept="image/*" multiple />
+          <div class="frame-options">
+            <label><input type="radio" name="frame" value="frame-rose" checked /> Розовая рамка</label>
+            <label><input type="radio" name="frame" value="frame-gold" /> Золотая рамка</label>
+            <label><input type="radio" name="frame" value="frame-sky" /> Нежно-небесная</label>
+          </div>
+          <div class="photo-gallery frame-rose" id="photo-gallery"></div>
+        </article>
+
+        <article class="feature card poem-card">
+          <h2>Тайное романтическое стихотворение</h2>
+          <p>Нажмите кнопку, и экран откроет для вас нежную поэзию.</p>
+          <button id="generate-poem">Создать стихотворение</button>
+          <div class="poem-output" id="poem-output">Ваше стихотворение появится здесь...</div>
+        </article>
+
+        <article class="feature card seal-card">
+          <h2>Выберите печать</h2>
+          <p>Дизайн восковых фигур блокирует цифровой конверт.</p>
+          <div class="seal-options">
+            <label><input type="radio" name="seal" value="💞" checked /> Вечная пара</label>
+            <label><input type="radio" name="seal" value="🌙🤍" /> Лунная ночь</label>
+            <label><input type="radio" name="seal" value="🌹👫" /> Роза и пара</label>
+          </div>
+          <div class="seal-preview">Текущая печать: <span id="seal-preview">💞</span></div>
+        </article>
+
+        <article class="feature card map-card">
+          <h2>Виртуальная карта воспоминаний</h2>
+          <p>Кликните на карту, чтобы отметить места ваших любимых моментов.</p>
+          <div class="map-shell" id="map-shell">
+            <div class="map-grid"></div>
+            <div class="map-marker" style="top: 30%; left: 20%;">❤️<span>Первое свидание</span></div>
+            <div class="map-marker" style="top: 60%; left: 40%;">✨<span>Первый танец</span></div>
+            <div class="map-marker" style="top: 45%; left: 75%;">🌸<span>Свидание у реки</span></div>
+          </div>
+          <div class="map-form">
+            <input id="marker-name" type="text" placeholder="Название места" />
+            <button id="add-marker">Добавить метку</button>
+          </div>
+          <div class="map-hint">Нажмите на карту, чтобы поставить метку.</div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
